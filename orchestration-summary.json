@@ -1,0 +1,127 @@
+{
+  "project": {
+    "name": "Portfolio Pribadi Muhammad Yunus",
+    "path": "/Users/yunus/Library/Application Support/TRAE SOLO/ModularData/ai-agent/work-mode-projects/6a42b00afd8111e237420dd0/portfolio-pribadi-muhammad-yunus",
+    "operation": "create",
+    "deviceType": "desktop",
+    "language": "id",
+    "dashboardMode": false,
+    "replicationMode": null,
+    "sourceUrl": null,
+    "visualSpecExcerpt": null,
+    "styleDefinitionBrief": "Portfolio personal developer dengan nuansa editorial modern, aksen teal yang matang, kontras rapi, kartu kaca ringan, dan dark/light mode yang terasa premium tanpa neon.",
+    "designRead": "Portfolio personal developer / recruiter dan collaborator / refined modern editorial / medium density / avoid generic neon-tech dashboard look",
+    "designDials": {
+      "layoutVariance": 4,
+      "motionIntensity": 3,
+      "visualDensity": 2
+    },
+    "styleContinuityAnchors": {
+      "colorSystem": {
+        "primaryColorRole": "Satu hue teal dewasa dipakai untuk CTA utama, highlight angka, link aktif, dan fokus.",
+        "brandHuePolicy": "Tidak memakai secondary atau accent hue tambahan; identitas visual dibangun lewat netral gelap-terang, border halus, dan tint teal.",
+        "stateColors": "Gunakan hanya untuk status semantik seperti sukses, warning, error, dan info."
+      },
+      "shapeSystem": "Kartu utama memakai radius 16px, komponen biasa 8px, tombol pil penuh; bentuk tetap rapi dan tidak terlalu membulat.",
+      "typographySystem": "Inter sebagai judul dan body, heading tegas dan rapat, body ringan dengan ritme editorial.",
+      "spacingSystem": "Whitespace lapang di hero dan antar section, tetapi daftar pengalaman tetap tertata padat dan mudah dibaca.",
+      "componentLanguage": "Panel kaca tipis, border lembut, shadow sangat ringan, statistik minimal, dan timeline pengalaman modular.",
+      "surfaceAndDepth": "Kedalaman dibentuk oleh layer surface dan border, bukan shadow berat; tampilan tetap bersih di light maupun dark mode.",
+      "imageryAndIconography": "Gunakan satu visual hero developer yang terasa profesional dan sinematik, lalu kombinasikan dengan elemen grid halus dan chip teknologi.",
+      "interactionTone": "Interaksi terasa halus, cepat, dan presisi dengan hover lembut, sticky navigation, dan toggle tema yang jelas."
+    },
+    "specsConstraints": null,
+    "sharedProjectShellContract": {
+      "navigationShell": "Top navigation transparan dengan blur ringan, anchor section, dan tombol toggle tema di kanan.",
+      "primaryColorSystem": "Satu hue teal sebagai warna identitas lintas light/dark mode.",
+      "typographySystem": "Inter digunakan konsisten untuk heading, lead, body, label, dan angka highlight.",
+      "radiusScale": "4px / 8px / 16px / full.",
+      "surfaceDepthModel": "Surface semi-transparan, border lembut, shadow maksimal tipis untuk panel statis.",
+      "ctaStyle": "CTA utama pil solid teal, CTA sekunder outline halus.",
+      "alignmentRules": "Grid dua kolom di hero lalu modul card dan timeline dengan alignment kiri yang konsisten."
+    },
+    "generationTree": null
+  },
+  "designSource": {
+    "operatingMode": "free-explore",
+    "libraryIdentity": {
+      "name": null,
+      "id": null,
+      "version": null,
+      "scope": null,
+      "path": null,
+      "versionSource": null
+    },
+    "cssFilePath": "/Users/yunus/Library/Application Support/TRAE SOLO/ModularData/ai-agent/work-mode-projects/6a42b00afd8111e237420dd0/portfolio-pribadi-muhammad-yunus/colors_and_type.css",
+    "brandPrefix": "yunus",
+    "themeMode": "light",
+    "designDecisionSummary": "Editorial-tech portfolio dengan tone profesional dan personal, aksen teal matang, panel transparan, dan dual theme.",
+    "componentContractKind": "compact-json",
+    "forbiddenInventedComponents": [],
+    "allowedComponents": [],
+    "styleConstraints": {
+      "radiusMax": 16,
+      "spacingBase": 4,
+      "fontSizeBody": 16,
+      "fontSizeMin": 13,
+      "controlHeightDefault": 44,
+      "controlHeightLarge": 52,
+      "staticShadowAlphaMax": 0.05
+    },
+    "productContext": {
+      "kitType": "personal-portfolio",
+      "productType": "Personal website for front-end and mobile developer"
+    },
+    "actualTokenNameReference": []
+  },
+  "pages": [
+    {
+      "nodeId": "page-index",
+      "slug": "index",
+      "title": "Beranda",
+      "htmlSrc": "pages/index.html",
+      "pageIndex": 1,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "Portfolio pribadi untuk menampilkan profil, pengalaman kerja, skill teknis, dan proyek pilihan Muhammad Yunus.",
+      "visualNorthStar": "Harus terasa seperti portfolio developer senior yang tenang, cerdas, dan modern, dengan penekanan pada kredibilitas produk nyata yang pernah dikerjakan.",
+      "compositionPattern": "Editorial split hero with modular proof cards",
+      "continuityAnchors": [
+        "Editorial hero dengan tipografi tegas dan kartu bukti cepat",
+        "Panel kaca ringan dengan border lembut",
+        "Aksen teal tunggal pada CTA, angka, dan link aktif"
+      ],
+      "libraryRestraintMode": false,
+      "uiKitPath": null,
+      "componentPlan": [],
+      "imagePlan": [
+        "hero-main.jpg"
+      ],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": [
+        "Konten pengalaman cukup panjang sehingga perlu ritme visual agar tidak terasa seperti CV mentah",
+        "Dark mode harus tetap kontras dan mudah dibaca pada timeline serta daftar skill"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "filename": "hero-main.jpg",
+      "role": "critical-hero",
+      "owningPage": "index",
+      "semanticDescription": "Visual hero bernuansa profesional yang merepresentasikan front-end dan mobile developer modern di ruang kerja premium.",
+      "status": "generated"
+    }
+  ],
+  "wiringPlan": [],
+  "hiddenInteractionPlan": []
+}

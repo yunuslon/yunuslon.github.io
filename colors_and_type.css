@@ -1,0 +1,183 @@
+:root {
+  color-scheme: light;
+  --yunus-color-primary-50: #eef8f7;
+  --yunus-color-primary-100: #d7efec;
+  --yunus-color-primary-200: #afe0d9;
+  --yunus-color-primary-300: #80cbc1;
+  --yunus-color-primary-400: #4db3a8;
+  --yunus-color-primary-500: #1f8a7b;
+  --yunus-color-primary-600: #166d62;
+  --yunus-color-primary-700: #12554c;
+  --yunus-color-primary-800: #103f39;
+  --yunus-color-primary-900: #0f312c;
+  --yunus-color-bg: #f6f7f9;
+  --yunus-color-bg-soft: #ffffff;
+  --yunus-color-bg-muted: #edf1f0;
+  --yunus-color-surface: rgba(255, 255, 255, 0.74);
+  --yunus-color-surface-strong: #ffffff;
+  --yunus-color-text: #161b1d;
+  --yunus-color-text-soft: #4d5b60;
+  --yunus-color-text-faint: #718087;
+  --yunus-color-border: rgba(15, 49, 44, 0.10);
+  --yunus-color-border-strong: rgba(15, 49, 44, 0.16);
+  --yunus-color-ring: rgba(31, 138, 123, 0.18);
+  --yunus-background: var(--yunus-color-bg);
+  --yunus-foreground: var(--yunus-color-text);
+  --yunus-card: var(--yunus-color-surface-strong);
+  --yunus-card-foreground: var(--yunus-color-text);
+  --yunus-popover: var(--yunus-color-surface-strong);
+  --yunus-popover-foreground: var(--yunus-color-text);
+  --yunus-primary: var(--yunus-color-primary-500);
+  --yunus-primary-foreground: #ffffff;
+  --yunus-muted: var(--yunus-color-bg-muted);
+  --yunus-muted-foreground: var(--yunus-color-text-soft);
+  --yunus-border: var(--yunus-color-border);
+  --yunus-input: var(--yunus-color-border-strong);
+  --yunus-color-state-success: #177245;
+  --yunus-color-state-warning: #af6f12;
+  --yunus-color-state-error: #be3b3b;
+  --yunus-color-state-info: #225dd7;
+  --yunus-gradient-hero: radial-gradient(circle at top left, rgba(31, 138, 123, 0.18), transparent 38%), linear-gradient(135deg, #f7fbfa 0%, #eef4f3 48%, #f4f7f8 100%);
+  --yunus-gradient-accent: linear-gradient(135deg, rgba(31, 138, 123, 0.18), rgba(31, 138, 123, 0.02));
+  --yunus-shadow-sm: 0 10px 30px rgba(12, 18, 20, 0.04);
+  --yunus-shadow-md: 0 16px 44px rgba(12, 18, 20, 0.05);
+  --yunus-radius-sm: 4px;
+  --yunus-radius-md: 8px;
+  --yunus-radius-lg: 16px;
+  --yunus-radius-full: 9999px;
+  --yunus-font-title: "Inter", "SF Pro Display", "Segoe UI", sans-serif;
+  --yunus-font-body: "Inter", "SF Pro Text", "Segoe UI", sans-serif;
+  --yunus-tracking-tight: -0.04em;
+  --yunus-tracking-base: -0.015em;
+  --yunus-container: 1200px;
+}
+
+.dark {
+  color-scheme: dark;
+  --yunus-color-bg: #0b1113;
+  --yunus-color-bg-soft: #11191b;
+  --yunus-color-bg-muted: #121c1f;
+  --yunus-color-surface: rgba(17, 25, 27, 0.78);
+  --yunus-color-surface-strong: #141e21;
+  --yunus-color-text: #edf5f4;
+  --yunus-color-text-soft: #b5c3c0;
+  --yunus-color-text-faint: #7f9491;
+  --yunus-color-border: rgba(237, 245, 244, 0.10);
+  --yunus-color-border-strong: rgba(237, 245, 244, 0.16);
+  --yunus-color-ring: rgba(128, 203, 193, 0.20);
+  --yunus-background: var(--yunus-color-bg);
+  --yunus-foreground: var(--yunus-color-text);
+  --yunus-card: var(--yunus-color-surface-strong);
+  --yunus-card-foreground: var(--yunus-color-text);
+  --yunus-popover: var(--yunus-color-surface-strong);
+  --yunus-popover-foreground: var(--yunus-color-text);
+  --yunus-primary: var(--yunus-color-primary-300);
+  --yunus-primary-foreground: #081112;
+  --yunus-muted: var(--yunus-color-bg-muted);
+  --yunus-muted-foreground: var(--yunus-color-text-soft);
+  --yunus-border: var(--yunus-color-border);
+  --yunus-input: var(--yunus-color-border-strong);
+  --yunus-gradient-hero: radial-gradient(circle at top left, rgba(77, 179, 168, 0.18), transparent 36%), linear-gradient(135deg, #0c1215 0%, #10191b 46%, #0b1113 100%);
+  --yunus-gradient-accent: linear-gradient(135deg, rgba(128, 203, 193, 0.18), rgba(128, 203, 193, 0.04));
+  --yunus-shadow-sm: 0 16px 40px rgba(0, 0, 0, 0.22);
+  --yunus-shadow-md: 0 20px 54px rgba(0, 0, 0, 0.28);
+}
+
+html {
+  font-family: var(--yunus-font-body);
+}
+
+body {
+  background: var(--yunus-color-bg);
+  color: var(--yunus-color-text);
+  font-family: var(--yunus-font-body);
+}
+
+.yunus-h1,
+.yunus-h2,
+.yunus-h3,
+.yunus-h4 {
+  font-family: var(--yunus-font-title);
+  letter-spacing: var(--yunus-tracking-tight);
+  color: var(--yunus-color-text);
+}
+
+.yunus-h1 {
+  font-size: clamp(2.9rem, 5vw, 5.2rem);
+  line-height: 0.94;
+  font-weight: 700;
+}
+
+.yunus-h2 {
+  font-size: clamp(2rem, 3vw, 3.4rem);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.yunus-h3 {
+  font-size: clamp(1.35rem, 2vw, 1.85rem);
+  line-height: 1.1;
+  font-weight: 650;
+}
+
+.yunus-h4 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: var(--yunus-tracking-base);
+}
+
+.yunus-body {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--yunus-color-text-soft);
+}
+
+.yunus-caption {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--yunus-color-text-faint);
+}
+
+.yunus-shell {
+  max-width: var(--yunus-container);
+  margin-inline: auto;
+}
+
+.yunus-glass {
+  background: var(--yunus-color-surface);
+  border: 1px solid var(--yunus-color-border);
+  box-shadow: var(--yunus-shadow-sm);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.yunus-chip {
+  border-radius: var(--yunus-radius-full);
+  border: 1px solid var(--yunus-color-border);
+  background: var(--yunus-gradient-accent);
+  color: var(--yunus-color-text);
+}
+
+.yunus-primary-button {
+  background: var(--yunus-color-primary-500);
+  color: white;
+  border-radius: var(--yunus-radius-full);
+  box-shadow: var(--yunus-shadow-sm);
+}
+
+.yunus-secondary-button {
+  background: transparent;
+  color: var(--yunus-color-text);
+  border: 1px solid var(--yunus-color-border-strong);
+  border-radius: var(--yunus-radius-full);
+}
+
+.yunus-divider-grid {
+  background-image:
+    linear-gradient(to right, rgba(127, 148, 145, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(127, 148, 145, 0.08) 1px, transparent 1px);
+  background-size: 34px 34px;
+}

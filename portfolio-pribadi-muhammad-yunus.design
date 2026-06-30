@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "id": "page-index",
+      "title": "Beranda",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782755548066,
+      "canvasData": {
+        "x": 0,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index.html",
+        "interactions": []
+      }
+    },
+    {
+      "id": "image-001",
+      "title": "Visual Hero",
+      "type": "image",
+      "version": 1,
+      "createdAt": 1782755548066,
+      "canvasData": {
+        "x": 0,
+        "y": 1747
+      },
+      "devMetadata": {
+        "imageSrc": "assets/hero-main.jpg"
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": true,
+    "deviceType": "desktop",
+    "projectName": "Portfolio Pribadi Muhammad Yunus",
+    "designLibrary": null,
+    "windowSize": {
+      "width": 317,
+      "height": 600
+    },
+    "showEdge": false
+  }
+}
