@@ -1,9 +1,14 @@
-// Portfolio app — Theme toggle, nav sync, scroll reveal, stat counter, Lucide icons
+// Portfolio app — Theme toggle, language toggle, nav sync, scroll reveal, stat counter, Lucide icons
 (function () {
   const storageKey = 'yunus-theme';
+  const langStorageKey = 'yunus-lang';
   const root = document.documentElement;
   const toggleButton = document.getElementById('theme-toggle');
   const themeLabel = document.getElementById('theme-label');
+  const langToggleButton = document.getElementById('lang-toggle');
+  const langLabel = document.getElementById('lang-label');
+  let currentLang = localStorage.getItem(langStorageKey) || 'id';
+  const i18nDict = window.I18N?.en || {};
   const statValues = document.querySelectorAll('[data-count]');
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('[data-nav-target]');
@@ -17,8 +22,51 @@
     if (toggleButton) {
       const isDark = theme === 'dark';
       toggleButton.setAttribute('aria-pressed', String(isDark));
-      themeLabel.textContent = isDark ? 'Mode terang' : 'Mode gelap';
+      // Use language-aware labels for theme
+      if (currentLang === 'en') {
+        themeLabel.textContent = isDark ? 'Light mode' : 'Dark mode';
+      } else {
+        themeLabel.textContent = isDark ? 'Mode terang' : 'Mode gelap';
+      }
     }
+  };
+
+  // Language toggle logic — cache original ID text and swap to EN when needed
+  const cachedTexts = new Map(); // Store original ID text for each element
+
+  const applyLang = (lang) => {
+    currentLang = lang;
+    root.setAttribute('lang', lang === 'en' ? 'en' : 'id');
+    
+    if (langToggleButton) {
+      langToggleButton.setAttribute('aria-pressed', String(lang === 'en'));
+      langLabel.textContent = lang === 'en' ? 'ID' : 'EN'; // Show target language
+    }
+
+    // Update theme label for current language
+    const currentTheme = root.classList.contains('dark') ? 'dark' : 'light';
+    applyTheme(currentTheme);
+
+    // Swap text content for all elements with data-i18n attribute
+    const i18nElements = document.querySelectorAll('[data-i18n]');
+    i18nElements.forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      
+      // Cache original text first time
+      if (!cachedTexts.has(key)) {
+        cachedTexts.set(key, el.textContent);
+      }
+      
+      // Swap text: EN from dict, ID from cache
+      if (lang === 'en' && i18nDict[key]) {
+        el.textContent = i18nDict[key];
+      } else {
+        el.textContent = cachedTexts.get(key) || el.textContent;
+      }
+    });
+
+    // Persist language preference
+    window.localStorage.setItem(langStorageKey, lang);
   };
 
   applyTheme(root.classList.contains('dark') ? 'dark' : 'light');
@@ -30,6 +78,17 @@
       window.localStorage.setItem(storageKey, nextTheme);
     });
   }
+
+  // Language toggle event listener
+  if (langToggleButton) {
+    langToggleButton.addEventListener('click', function () {
+      const nextLang = currentLang === 'en' ? 'id' : 'en';
+      applyLang(nextLang);
+    });
+  }
+
+  // Apply saved language preference on load
+  applyLang(currentLang);
 
   const setActiveLink = (id) => {
     navLinks.forEach((link) => {
