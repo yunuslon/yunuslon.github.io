@@ -1,3 +1,5 @@
+@source "./src/partials/**/*.html";
+@source "./src/template.html";
 @import "tailwindcss";
 
 /* ============================================================
