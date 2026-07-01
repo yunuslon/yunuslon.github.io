@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Yunus — Front-End & Mobile Developer</title>
+  <meta name="description" content="Portfolio pribadi Muhammad Yunus, Front-End dan Mobile Developer untuk fintech, healthcare, HR tech, e-commerce, dan transport." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Anti-FOUC: MUST stay inline & run before paint. Do NOT move to app.js defer. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('yunus-theme');
+        var root = document.documentElement;
+        root.classList.remove('light', 'dark');
+        root.classList.add(saved === 'dark' ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body class="min-h-screen font-sans antialiased bg-background text-foreground">
+  <div class="page-shell">
+    <div class="page-grid" aria-hidden="true"></div>
+    <div class="page-glow" aria-hidden="true"></div>
+
+    <!-- @include partials/header.html -->
+    <!-- @include partials/hero.html -->
+    <!-- @include partials/tentang.html -->
+    <!-- @include partials/pengalaman.html -->
+    <!-- @include partials/proyek.html -->
+    <!-- @include partials/skill.html -->
+    <!-- @include partials/kontak.html -->
+    <!-- @include partials/footer.html -->
+  </div>
+
+  <script src="assets/app.js" defer></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
